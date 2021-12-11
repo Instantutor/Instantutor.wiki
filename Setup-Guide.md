@@ -1,5 +1,18 @@
 ## Getting Started
 
+### Installing git and cloning the repository
+
+To start development you must first clone the repository from Github. To contribute message any members of the team like, Samyuth Sagi (sagiwaffles#8497) on discord so you can be added to the Github Organization. Once you are added you can contribute directly to this repository
+
+You could alternatively fork the repository to work on changes before being added and to have your own copy. To do this go to the [home page](https://github.com/Instantutor/Instantutor) of this repository, and click the Fork button in the top right corner (you can actually do that from here directly if you would like).
+
+Once you have done either of these steps the next thing you need to do is download git. To do so follow the instructions [here](https://git-scm.com/downloads).
+
+Finally clone the repository (read more about what this means [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories)):
+```
+git clone https://github.com/Instantutor/Instantutor.git
+```
+
 ### Setting up NPM and Node.js
 
 Node.js is a core requirement for development as it is needed to get started with the front or backend
@@ -79,4 +92,8 @@ This section only applies to Windows users who would prefer not to use Virtual B
     * Open windows power shell
     * Run ``wsl --set-default-version 2``
 
+Again to get familiar with Linux you can start [here](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview).
+
 ### Installing Elastic Beanstalk Command Line Interface
+
+The elastic beanstalk command line interface (EB CLI) is a very useful interface for deploying the application to AWS Elastic Beanstalk. Luckily there is very good documentation on installing this very powerful tool. You can simply follow the instructions from Elastic Beanstalk [here](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb-cli3-install.html#eb-cli3-install.scripts)
