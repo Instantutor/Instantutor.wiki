@@ -66,25 +66,17 @@ This section only applies to Windows users who would prefer not to use Virtual B
     * Go to Start Menu → Settings → System → About
     * Under the "Windows specification" section, look for the "Version"
 2. Enable WSL
-    * Go to Menu → Settings → Search
-
-Turn on "Windows Subsystem for Linux":
-Start Menu → Settings → Search for "Turn Windows features on or off".
-From that menu, check the box next to "Windows Subsystem for Linux"
-
-You'll need to reboot your computer now.
-
-Go to the Microsoft Store, https://aka.ms/wslstore,
-Click "Open" to launch the store.
-Choose the Ubuntu distribution, and press "Get" and "Install" to download.
-
-After the download is finished, press "Launch".
-This will Open the WSL/Ubuntu terminal and Install Ubuntu on Windows.
-You will be asked to choose a username & password.
-
-You will probably want to "Pin" Ubuntu to your Start menu.
-You can do this by searching for "Ubuntu" in your start menu, and then right clicking on the icon.
-
-Make sure you are using wsl version 2
+    * Go to Menu → Settings and search for turn windows features on or off
+    * Check the box next to Windows Subsystem for Linux
+    * Reboot the computer now
+3. Install Ubuntu from the Microsoft Store
+    * Launch the Microsoft Store application
+    * Choose an Ubuntu distribution, press "Get" and "Install" to install
+4. Press "Launch" after the download is finished
+    * Opens WSL/Ubuntu terminal and install Ubuntu on Windows
+    * Choose a username and password
+5. Switch to WSL version 2
+    * Open windows power shell
+    * Run ``wsl --set-default-version 2``
 
 ### Installing Elastic Beanstalk Command Line Interface
