@@ -1,0 +1,1 @@
+The current plan involves using a CNN based Natural Language Processing (NLP) Model, a collaborative filtering system, and an RNN based Recommender Model to recommend the most suitable tutors.
