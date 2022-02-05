@@ -1,6 +1,6 @@
 The current plan involves using a CNN based Natural Language Processing (NLP) Model, a collaborative filtering system, and an RNN based Recommender Model to recommend to users the most suitable tutors.
 
-We will begin training with the data from https://github.com/Instantutor/Instantutor-Research/tree/main/Datasets. In particular, we would like to focus on request, subject, ratings, and course.
+We will begin training with the data from https://github.com/Instantutor/Instantutor-Research/tree/main/Datasets. In particular, we would like to focus on the request, subject, ratings, and course features.
 
 Language processing may be applied to convert user requests to a more sophisticated representation that will help match users. Tutor descriptions may also be processed to detail the strengths of each tutor with respect to their field.
 
