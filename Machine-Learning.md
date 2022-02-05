@@ -20,5 +20,5 @@ Recommender Models:
 * https://medium.com/decathlontechnology/building-a-rnn-recommendation-engine-with-tensorflow-505644aa9ff3
 * https://realpython.com/build-recommendation-engine-collaborative-filtering/#steps-involved-in-collaborative-filtering
 
-
+* http://pzs.dstu.dp.ua/DataMining/recom/bibl/1aggarwal_c_c_recommender_systems_the_textbook.pdf
 
