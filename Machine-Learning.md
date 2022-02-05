@@ -2,11 +2,12 @@ The current plan involves using a CNN based Natural Language Processing (NLP) Mo
 
 We will begin training with the data from https://github.com/Instantutor/Instantutor-Research/tree/main/Datasets. In particular, we would like to focus on request, subject, ratings, and course.
 
-Language processing may be applied to tutor descriptions to detail the strengths of each tutor with respect to their field.
+Language processing may be applied to convert user requests to a more sophisticated representation that will help match users. Tutor descriptions may also be processed to detail the strengths of each tutor with respect to their field.
 
-Availability will be assessed using algorithms.
+In the future, k-means clustering may also be done to facilitate the process of selecting tutor recommendation. 
 
 To learn more about NLP, Collaborative Filtering, or Recommender Models, visit these links:
+
 NLP:
 * https://towardsdatascience.com/nlp-with-cnns-a6aa743bdc1e
 
@@ -15,6 +16,7 @@ Collaborative Filtering:
 
 Recommender Models:
 * https://towardsdatascience.com/introduction-to-recommender-systems-6c66cf15ada
+* https://towardsdatascience.com/intro-to-recommender-system-collaborative-filtering-64a238194a26
 * https://medium.com/decathlontechnology/building-a-rnn-recommendation-engine-with-tensorflow-505644aa9ff3
 * https://realpython.com/build-recommendation-engine-collaborative-filtering/#steps-involved-in-collaborative-filtering
 
