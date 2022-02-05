@@ -4,7 +4,7 @@ We will begin training with the data from https://github.com/Instantutor/Instant
 
 Language processing may be applied to convert user requests to a more sophisticated representation that will help match users. Tutor descriptions may also be processed to detail the strengths of each tutor with respect to their field.
 
-In the future, k-means clustering may also be done to facilitate the process of selecting tutor recommendation. 
+In the future, K-means clustering may also be done to facilitate the process of selecting tutor recommendation. 
 
 To learn more about NLP, Collaborative Filtering, or Recommender Models, visit these links:
 
