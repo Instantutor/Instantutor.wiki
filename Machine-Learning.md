@@ -6,7 +6,7 @@ Language processing may be applied to convert user requests to a more sophistica
 
 In the future, K-means clustering may also be done to facilitate the process of selecting tutor recommendation. 
 
-To learn more about NLP, Collaborative Filtering, or Recommender Models, visit these links:
+To learn more about NLP, Collaborative Filtering, or Recommender Models, visit these resources:
 
 NLP:
 * https://towardsdatascience.com/nlp-with-cnns-a6aa743bdc1e
