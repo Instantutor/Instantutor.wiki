@@ -6,6 +6,7 @@ On the docker branch is an application that instead uses docker containers and d
 * https://aws.plainenglish.io/deploy-multi-container-docker-to-elastic-beanstalk-with-ci-cd-using-codepipeline-and-aws-ecr-d1d5be0aaa20
 * https://medium.com/analytics-vidhya/deploying-a-multi-container-web-application-aws-elastic-beanstalk-c5f95d266842
 * https://www.youtube.com/watch?v=HtWgb_vbyvY
+* https://www.youtube.com/watch?v=nhqcecpi47s
 
 The below is a guide for mern stack app deployment to digital ocean
 * https://www.youtube.com/watch?v=DftsReyhz2Q
