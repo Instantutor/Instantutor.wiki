@@ -1,0 +1,1 @@
+The main function of this API is to authenticate the user that is trying to sign in to their account. It uses a JSON web token to keep track of the user signed in for a limited time.
