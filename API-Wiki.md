@@ -1,1 +1,0 @@
-Wiki for new members in Instantutor to get more familiar with the APIs that are used. Descriptions of how each API functions and what they use so that new members can get accustomed quicker and can start making commits sooner.
