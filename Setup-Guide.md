@@ -45,13 +45,13 @@ Once you have setup npm and Node.js you must install the dependencies for the fr
 Once you are in the Instantutor directory run the following commands in the terminal to install the dependencies for the backend:
 ```
 cd server
-npm install
+npm ci
 ```
 
 Do the same for the front end. Navigate back to the root directory using ``cd ..`` and run the following:
 ```
 cd client
-npm install
+npm ci
 ```
 
 ## Advanced
