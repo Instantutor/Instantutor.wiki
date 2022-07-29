@@ -17,14 +17,9 @@ A multipurpose route to get requests that can filter by the status and state. Op
     user (requests made by a certain user)
 @requires: Request body is of the following format
     {
-        state: [
-            String
-        ],
-        status: [
-            String
-        ]
+        queries: [{ status: String, state: String }]
     }
-Must have a state field, and a status field within request body. Both fields must be a list of strings which are valid status and states.
+Must have a queries field, within query any objects must have status and state, status must be in a valid status state pair.
 @returns: A list of requests specified by the query string
     [
         {request A},
