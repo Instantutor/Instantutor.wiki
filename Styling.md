@@ -6,3 +6,7 @@ Essentially there are a couple of folders with template designs for the dashboar
 
 The main features taken from [dashboard.css](https://github.com/Instantutor/Instantutor/blob/redesign/client/src/assets/css/bootstrap.css) are:
 * "Perfect Scrollbar"
+
+Search bar:
+
+The search bar allows students and tutors to search each other in the database. It has an autocomplete component done by Samyuth. The current front-end design is simple and in the future, we expect better styling and filter results as the user inputs. 
